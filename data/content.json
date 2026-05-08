@@ -1,222 +1,384 @@
 {
   "navbar": {
-    "logoTagline": "The Steel Hub",
+    "logoTagline": "Craft & Clay Studio",
     "navLinks": [
-      { "href": "#about", "label": "About" },
-      { "href": "#products", "label": "Products" },
-      { "href": "#brands", "label": "Brands" },
-      { "href": "#cases", "label": "Case Studies" },
-      { "href": "#clients", "label": "Clients" }
+      {
+        "href": "#about",
+        "label": "About"
+      },
+      {
+        "href": "#portfolio",
+        "label": "Portfolio"
+      },
+      {
+        "href": "#workshops",
+        "label": "Workshops"
+      },
+      {
+        "href": "#testimonials",
+        "label": "Testimonials"
+      },
+      {
+        "href": "#contact",
+        "label": "Contact"
+      }
     ],
-    "ctaLabel": "Contact Us"
+    "ctaLabel": "Book Now"
   },
   "categories": [
     {
-      "label": "Flat Products",
-      "title": "Plates, Sheets\n& Coils",
-      "img": "/products/ms-hrc-plate.jpeg",
-      "desc": "HRC plates, CRC sheets, GP plates and coils for heavy fabrication."
+      "label": "Handmade Homewares",
+      "title": "Bowls, Plates\n& Vessels",
+      "img": "https://source.unsplash.com/1600x900/?business%2Coffice%2Cprofessional&sig=0",
+      "desc": "Artisanal ceramic bowls, dinner plates, and functional vessels crafted with care for everyday elegance."
     },
     {
-      "label": "Structural Steel",
-      "title": "Angles, Beams\n& Channels",
-      "img": "/products/beams.jpeg",
-      "desc": "I-beams, H-beams, angles, channels and TMT bars for load-bearing structures."
+      "label": "Custom Creations",
+      "title": "Bespoke\nCommissions",
+      "img": "https://source.unsplash.com/1600x900/?team%2Cmeeting%2Ccorporate&sig=1",
+      "desc": "Personalized ceramic pieces designed specifically for your home, event, or collection."
     },
     {
-      "label": "Roofing & Sheets",
-      "title": "Roofing &\nCladding",
-      "img": "/products/colour-coated-sheets.jpeg",
-      "desc": "GI corrugated, colour-coated, polycarbonate and deck sheets for all roofing needs."
+      "label": "Pottery Workshops",
+      "title": "Learn the\nCraft",
+      "img": "https://source.unsplash.com/1600x900/?city%2Cbuilding%2Cmodern&sig=2",
+      "desc": "Hands-on pottery and ceramic classes for beginners, intermediate, and advanced learners."
     }
   ],
   "theme": {
-    "primary": "#4A6FA5",
-    "primaryDark": "#2D5585",
-    "secondary": "#1B2A3B",
-    "secondaryLight": "#243550"
+    "primary": "#C56A39",
+    "primaryDark": "#C56A39",
+    "secondary": "#8B3E15",
+    "secondaryLight": "#8B3E15",
+    "accent": "#F5A672",
+    "accentLight": "#F5A672"
   },
   "branding": {
     "logoUrl": "",
-    "logoText": "NAMO STEEL",
-    "headingFont": "Inter",
+    "logoText": "Craft & Clay Studio",
+    "headingFont": "Space Grotesk",
     "bodyFont": "Inter",
-    "selectedPalette": "steel-midnight"
+    "selectedPalette": "earthy-warm"
   },
   "hero": {
-    "badge": "SINCE 1995",
-    "title": "Steel Solutions for\nSolid Foundations.",
-    "subtitle": "Crafting the Backbone of Industry.",
-    "phone": "+91 98604 89490",
-    "ctaText": "Explore Products",
+    "badge": "ARTISAN STUDIO",
+    "title": "Handcrafted Ceramics\nfor Conscious Living.",
+    "subtitle": "Where Ancient Craft Meets Modern Design.",
+    "phone": "+91 98765 43210",
+    "ctaText": "Get in Touch",
     "stats": [
-      { "num": "30+", "label": "Years Experience" },
-      { "num": "15+", "label": "Brands" },
-      { "num": "ISI", "label": "Certified Products" }
+      {
+        "num": "8+",
+        "label": "Years Crafting"
+      },
+      {
+        "num": "500+",
+        "label": "Happy Customers"
+      },
+      {
+        "num": "100%",
+        "label": "Handmade"
+      }
     ]
   },
   "about": {
-    "sectionLabel": "About Our Company",
-    "heading": "Your Trusted Partner in Steel & Structure.",
-    "description": "We are trusted dealers in construction and industrial steel products, serving the industry for over 30 years. Known for quality, reliability, and competitive pricing, we supply ISI-certified steel with assured strength and precision. Backed by strong manufacturer tie-ups, we ensure timely delivery and customer satisfaction across every order.",
+    "sectionLabel": "About Our Studio",
+    "heading": "Pottery Rooted in Tradition, Designed for Today.",
+    "description": "Craft & Clay Studio is a boutique pottery studio in Mumbai dedicated to creating beautiful, functional ceramic pieces. Founded on the belief that handmade objects tell stories, we blend traditional pottery techniques with contemporary design. Every piece is thoughtfully crafted, fired with intention, and designed to bring warmth and character to your home. From dinnerware to decorative vessels, we celebrate the art of clay.",
     "checklist": [
-      "ISI-Certified, High-Strength Products",
-      "Wide Product Range",
-      "30+ Years of Industry Trust"
+      "100% Hand-Thrown & Hand-Sculpted",
+      "Ethically Sourced Materials",
+      "8 Years of Artisan Excellence"
     ],
-    "vision": "To deliver superior-quality steel solutions that consistently exceed customer expectations through innovation, service excellence, and long-term partnerships.",
-    "mission": "To build lasting relationships by offering exceptional service, embracing technology, and supporting every customer's steel requirement with integrity and expertise."
+    "vision": "To inspire a global community that values handcrafted beauty, sustainability, and the stories behind everyday objects.",
+    "mission": "To create exceptional ceramic pieces that enrich lives, foster creativity, and preserve the timeless craft of pottery through education and collaboration."
   },
   "why": {
-    "sectionLabel": "Why Choose Us?",
-    "heading": "Reasons to Partner with Namo Steel",
+    "sectionLabel": "Why Choose Craft & Clay?",
+    "heading": "Reasons to Love Our Studio",
     "items": [
-      { "title": "30+ Years of Industry Experience" },
-      { "title": "ISI-Certified, High-Strength Products" },
-      { "title": "Strong Manufacturer Partnerships" },
-      { "title": "Fast, On-Time Delivery" },
-      { "title": "Competitive Pricing" },
-      { "title": "Wide Product Range Under One Roof" }
+      {
+        "title": "Authentic Hand-Thrown Ceramics"
+      },
+      {
+        "title": "Sustainable, Eco-Friendly Practice"
+      },
+      {
+        "title": "Personalized Custom Commissions"
+      },
+      {
+        "title": "Expert-Led Workshop Experiences"
+      },
+      {
+        "title": "Unique, One-of-a-Kind Pieces"
+      },
+      {
+        "title": "Community-Focused Artisan Studio"
+      }
     ]
   },
   "certifications": {
-    "sectionLabel": "Our Certifications & Partners",
-    "heading": "Quality You Can Trust",
+    "sectionLabel": "Our Credentials & Practice",
+    "heading": "Craft You Can Trust",
     "items": [
-      { "num": "01", "title": "All Products are ISI Certified" },
-      { "num": "02", "title": "Sourced from Top-Tier Manufacturers" },
-      { "num": "03", "title": "Strict Quality Control for Strength, Shape, Gauge & Bonding" }
+      {
+        "num": "01",
+        "title": "Certified Ceramic Artist with International Training"
+      },
+      {
+        "num": "02",
+        "title": "Food-Safe & Kiln-Tested Every Piece"
+      },
+      {
+        "num": "03",
+        "title": "Sustainable Clay & Non-Toxic Glazes"
+      }
     ]
   },
   "services": {
-    "sectionLabel": "Service Excellence",
-    "heading": "Delivering Beyond Expectations",
+    "sectionLabel": "Our Services",
+    "heading": "Crafting Experiences Beyond Products",
     "items": [
       {
-        "title": "Fast & On-Time Delivery",
-        "desc": "We understand project timelines. Our logistics ensure your material arrives exactly when you need it."
+        "title": "Pottery Workshops",
+        "desc": "Beginner, intermediate, and advanced classes. Learn wheel throwing, hand-building, and glazing techniques in our welcoming studio environment."
       },
       {
-        "title": "High Accuracy in Order Fulfillment",
-        "desc": "Precise quantities, correct grades, and verified dimensions on every single order."
+        "title": "Custom Commissions",
+        "desc": "Work with our artist to design bespoke ceramic pieces for weddings, corporate gifts, collections, and special occasions."
       },
       {
-        "title": "Technical Support & Customized Solutions",
-        "desc": "Our experts help you choose the right product and can supply made-to-order specifications."
+        "title": "Corporate & Private Events",
+        "desc": "Host team-building pottery sessions, art retreats, and exclusive workshops at our studio or your venue."
       }
     ]
   },
   "brands": [
-    "ROOPAM STEEL", "TATA STEEL", "SAIL (सेल)", "VIZAG STEEL",
-    "PUSHPA TMX 500", "RAJURI STEEL", "BHUSHAN POWER & STEEL",
-    "SHREE OM 500 TMT", "RAMA STEEL", "ICON STEEL TMT REBAR",
-    "APL APOLLO", "UMA 550 TMT BARS", "KALIKA STEEL", "GSPL 500 TMT", "JSW STEEL"
+    "Craft & Clay Original",
+    "Handspun Series",
+    "Earthen Vessels Collection",
+    "Minimalist Forms",
+    "Textured Heritage Line",
+    "Glaze Study Series",
+    "Functional Art Range",
+    "Seasonal Releases",
+    "Commission Collaborations",
+    "Studio Exclusive Pieces",
+    "Workshop Student Works",
+    "Collaborative Makers",
+    "Artist Limited Edition",
+    "Heritage Techniques",
+    "Contemporary Craft"
   ],
   "caseStudies": [
     {
       "num": "01",
-      "title": "Industrial Packers",
-      "client": "Client: Gaurav",
-      "project": "Custom Skids from Chequered Plates",
-      "desc": "We designed and supplied custom-made skids from chequered plates to securely transport engines. The skids were precisely engineered for a perfect fit, ensuring safe transport and reusability for up to 5 years. With a 7-year track record of supplying quality raw materials like channels & plates, we delivered a durable, returnable solution that met all requirements for accuracy, strength, and ease of handling."
+      "title": "Wedding Table Settings",
+      "client": "Client: The Deshmukh Family",
+      "project": "Custom Dinnerware for 200 Guests",
+      "desc": "We created a bespoke dinner set featuring hand-thrown plates, bowls, and serving vessels for an intimate 200-guest wedding celebration. Each piece was glazed in a custom warm terracotta shade to match the wedding theme. The clients were moved by how the handmade quality added personal warmth to their special day, with many guests requesting custom pieces afterward."
     },
     {
       "num": "02",
-      "title": "Omkar Industries",
-      "client": "Client: Omkar Joshi (Owner)",
-      "project": "Custom-Dimension CRC Sheets",
-      "desc": "Omkar Industries required made-to-order CRC sheets in precise dimensions: 435 × 1250 × 1.5 mm and 353 × 1250 × 1.5 mm. They needed sheets with exact measurements, high-quality finish, scratch-free surfaces, no rust, and secure packaging. We delivered perfectly matched material meeting all quality standards."
+      "title": "Interior Design Collaboration",
+      "client": "Client: Sage Design Studio",
+      "project": "Ceramic Installation for Luxury Residential Space",
+      "desc": "Sage Design Studio commissioned us to create 15 large sculptural vessels for a high-end Mumbai apartment. We designed and hand-threw each piece to complement the minimalist interior. The collection became a stunning focal point, with the clients praising the balance of form, function, and artistry in the final installation."
     },
     {
       "num": "03",
-      "title": "Patil Automation Limited",
-      "client": "6-Year Partnership",
-      "project": "Plates, Angles, Channels & CRC Sheets",
-      "desc": "Referred by BNI member Shashi Ji, we began supplying plates, angles, channels, CRC sheets and more to Patil Automation Limited six years ago. Our quality and timely service have made this a lasting partnership that continues today."
+      "title": "Corporate Gifting Program",
+      "client": "4-Year Partnership with Tech Startup",
+      "project": "Customized Ceramic Gifts for Client Appreciation",
+      "desc": "A growing tech company commissioned us annually to create branded ceramic pieces as client gifts. Over four years, we've produced over 300 custom bowls and vessels, each subtly embossed with their logo. This ongoing partnership demonstrates how handmade gifts build stronger client relationships."
     },
     {
       "num": "04",
-      "title": "Convill Landmark",
-      "client": "₹10 Crore Project",
-      "project": "PMC Bars for Entire Development",
-      "desc": "Through a strong referral from BNI members Kareem Chambe and Omkar, we connected with Convill Landmark. This recommendation led to a ₹10 crore project, where we supplied PMC bars for the entire development."
+      "title": "Boutique Retail Partnership",
+      "client": "Artisan Collective Mumbai",
+      "project": "Exclusive Retail Line & Monthly Supply",
+      "desc": "We partnered with an artisan collective to supply an exclusive line of ceramic homewares. Our pieces are now stocked in their flagship store, with monthly commissioned designs. The partnership has expanded our reach and introduced our work to a wider audience of design-conscious customers."
     },
     {
       "num": "05",
-      "title": "Doodh Techno Projects",
-      "client": "3-Year Partnership",
-      "project": "TMT Bars & Structural Steel",
-      "desc": "Referred by member Shubham, we have been supplying TMT bars and structural steel to Doodh Techno Projects for the past three years, ensuring consistent quality and timely delivery."
+      "title": "Workshop Series Expansion",
+      "client": "100+ Workshop Participants",
+      "project": "Monthly Pottery Classes & Special Events",
+      "desc": "Our popular pottery workshops have grown from intimate 4-person sessions to 100+ participants yearly. Many beginners have returned multiple times, and several have become regular collectors of our pieces. The workshop community has become our strongest brand advocates."
     },
     {
       "num": "06",
-      "title": "Praveen Rawat & Associates",
-      "client": "3-Year Partnership",
-      "project": "TMT Bars for Modern College Contractors",
-      "desc": "Referred by member Sandeep Shah, we began supplying TMT bars to Praveen Rawat and Associates, contractors for Modern College, for the past three years."
+      "title": "Sustainable Living Initiative",
+      "client": "Partnership with Eco-Conscious Brands",
+      "project": "Handmade Dinnerware for Zero-Waste Events",
+      "desc": "We collaborated with sustainable lifestyle brands to provide handmade ceramic dinnerware for eco-friendly corporate events. Our pieces replaced disposable tableware, and clients loved the message of sustainability paired with beautiful craftsmanship."
     }
   ],
   "clients": [
-    "Abhiyanta PMC Pvt Ltd", "Matchwell Engineering Pvt Ltd",
-    "Darsheel Construction", "Mahati Industries Pvt Ltd",
-    "Elements Technofabs Pvt Ltd", "Omkar Industries",
-    "Konbil Landmarks", "Patil Automation",
-    "Industrial Packers", "Pravin Raut & Associates",
-    "Innoova Construction", "Q Point Engineering",
-    "Surich Industries", "Scon Projects"
+    "The Deshmukh Family",
+    "Sage Design Studio",
+    "Artisan Collective Mumbai",
+    "Tech Startup India",
+    "Luxury Hotels Group",
+    "Wedding Planners Association",
+    "Eco-Living Collective",
+    "Interior Design Firms",
+    "Corporate Event Planners",
+    "Boutique Restaurants",
+    "Art Collectors",
+    "Design Galleries",
+    "Sustainable Lifestyle Brands",
+    "Community Arts Organizations"
   ],
   "contact": {
     "sectionLabel": "Get In Touch",
-    "heading": "Let's Build Something Strong Together",
-    "subheading": "Reach out to us for inquiries, quotes, or customized steel solutions. We're ready to serve your project needs.",
-    "phone": "+91 98604 89490",
-    "email": "namotradelink@gmail.com",
-    "address": "Office No. 801, Apex Business Court,\nNear Gangadham, Pune 411037",
-    "businessType": "Iron & Steel Merchants"
+    "heading": "Let's Create Something Beautiful Together",
+    "subheading": "Reach out to us for custom commissions, workshop bookings, or to visit our studio. We'd love to hear about your ceramic dreams.",
+    "phone": "+91 98765 43210",
+    "email": "hello@craftandclay.in",
+    "address": "Craft & Clay Studio,\nBandra West, Mumbai 400050",
+    "businessType": "Artisan Pottery & Ceramics Studio"
   },
   "footer": {
-    "brandName": "NAMO STEEL",
-    "tagline": "Trusted dealers in construction and industrial steel products since 1995. Serving the industry with quality, reliability, and competitive pricing.",
-    "presentedBy": "Pratik Khivsara",
-    "presentedEmail": "namotradelink@gmail.com",
-    "presentedPhone": "+91 98604 89490",
-    "copyright": "© 2025 Namo Steel. All rights reserved. | Iron & Steel Merchants Since 1995"
+    "brandName": "Craft & Clay Studio",
+    "tagline": "Handcrafted ceramics celebrating the timeless art of pottery. Commissioning beautiful, functional pieces for conscious living in Mumbai since 2017.",
+    "presentedBy": "Anaya Kapoor",
+    "presentedEmail": "hello@craftandclay.in",
+    "presentedPhone": "+91 98765 43210",
+    "copyright": "© 2026 Craft & Clay Studio. All rights reserved.",
+    "ctaText": "Get in Touch"
   },
   "products": {
-    "sectionLabel": "Our Product Range",
-    "heading": "Steel Solutions for Every Need",
+    "sectionLabel": "Our Collections",
+    "heading": "Handcrafted Ceramic Pieces",
     "flat": [
-      { "title": "M.S-HRC Plate", "desc": "Hot rolled coil plates for heavy construction & fabrication.", "img": "/products/ms-hrc-plate.jpeg" },
-      { "title": "CRC Plate", "desc": "Cold rolled plates with smooth finish and precision thickness.", "img": "/products/crc-plate.jpeg" },
-      { "title": "Sheet", "desc": "Versatile steel sheets for industrial and structural applications.", "img": "/products/sheet.jpeg" },
-      { "title": "GP Plate", "desc": "Galvanized plates offering superior corrosion resistance.", "img": "/products/gp-plate.jpeg" }
+      {
+        "title": "Dinner Plates",
+        "desc": "Hand-thrown ceramic plates in multiple sizes, glazed for everyday elegance and durability.",
+        "img": "https://source.unsplash.com/1600x900/?workspace%2Cclean%2Cbright&sig=3"
+      },
+      {
+        "title": "Appetizer & Dessert Plates",
+        "desc": "Smaller companion pieces with unique glaze treatments, perfect for intimate table settings.",
+        "img": "https://source.unsplash.com/1600x900/?professional%2Csuit%2Cconfident&sig=4"
+      },
+      {
+        "title": "Serving Platters",
+        "desc": "Large, artistically glazed platters ideal for entertaining and beautiful table presentations.",
+        "img": "https://source.unsplash.com/1600x900/?office%2Cinterior%2Cmodern&sig=5"
+      },
+      {
+        "title": "Shallow Bowls",
+        "desc": "Wide-rimmed bowls perfect for salads, pasta, or decorative display with organic textures.",
+        "img": "https://source.unsplash.com/1600x900/?brand%2Cidentity%2Cprofessional&sig=6"
+      }
     ],
     "tubular": [
-      { "title": "M.S Pipes", "desc": "Mild steel pipes for structural and industrial piping needs.", "img": "/products/ms-pipes.jpeg" },
-      { "title": "GP Pipes", "desc": "Galvanized pipes for plumbing, fencing, and construction.", "img": "/products/gp-pipes.jpeg" },
-      { "title": "CRC Pipes", "desc": "Cold rolled pipes with smooth finish for precision use cases.", "img": "/products/crc-pipes.jpeg" }
+      {
+        "title": "Tall Cylindrical Vessels",
+        "desc": "Hand-thrown vessels for dried flowers, sculptural presence, and minimalist interiors.",
+        "img": "https://source.unsplash.com/1600x900/?growth%2Csuccess%2Cbusiness&sig=7"
+      },
+      {
+        "title": "Vase Collection",
+        "desc": "Various vase forms with fluid glazes, designed to showcase blooms or stand alone as art.",
+        "img": "https://source.unsplash.com/1600x900/?business%2Coffice%2Cprofessional&sig=0"
+      },
+      {
+        "title": "Pencil & Brush Holders",
+        "desc": "Functional yet beautiful ceramic vessels for desks, studios, and creative spaces.",
+        "img": "https://source.unsplash.com/1600x900/?team%2Cmeeting%2Ccorporate&sig=1"
+      }
     ],
     "structural": [
-      { "title": "Angles (Z, T, Equal)", "desc": "Structural angles for framing, brackets & support structures.", "img": "/products/angles.jpeg" },
-      { "title": "Flats", "desc": "Steel flats for fabrication, gates, grills & industrial uses.", "img": "/products/flats.jpeg" },
-      { "title": "Beams", "desc": "I-beams & H-beams for load-bearing structural applications.", "img": "/products/beams.jpeg" },
-      { "title": "Channels", "desc": "C-channels and U-channels for structural frameworks.", "img": "/products/channels.jpeg" },
-      { "title": "TMT Bars", "desc": "ISI-certified TMT bars for RCC construction & reinforcement.", "img": "/products/tmt-bars.jpeg" },
-      { "title": "CRC Coils", "desc": "Cold rolled coils for manufacturing and automotive parts.", "img": "/products/crc-coils.jpeg" }
+      {
+        "title": "Deep Mixing Bowls",
+        "desc": "Generously-sized bowls for kitchen prep, serving, and baking with food-safe glazes.",
+        "img": "https://source.unsplash.com/1600x900/?city%2Cbuilding%2Cmodern&sig=2"
+      },
+      {
+        "title": "Nesting Bowls",
+        "desc": "Sets of 3-4 bowls in graduating sizes, stackable and space-saving for modern homes.",
+        "img": "https://source.unsplash.com/1600x900/?workspace%2Cclean%2Cbright&sig=3"
+      },
+      {
+        "title": "Sculptural Vessels",
+        "desc": "Artistic one-of-a-kind pieces exploring form, texture, and glaze in contemporary ceramic art.",
+        "img": "https://source.unsplash.com/1600x900/?professional%2Csuit%2Cconfident&sig=4"
+      },
+      {
+        "title": "Textured Handleware",
+        "desc": "Mugs and drinking vessels with organic handles, perfect for tea, coffee, or display.",
+        "img": "https://source.unsplash.com/1600x900/?office%2Cinterior%2Cmodern&sig=5"
+      },
+      {
+        "title": "Candleholder Sets",
+        "desc": "Hand-formed ceramic candle holders in various sizes, adding warmth and ambiance to any space.",
+        "img": "https://source.unsplash.com/1600x900/?brand%2Cidentity%2Cprofessional&sig=6"
+      },
+      {
+        "title": "Decorative Boxes",
+        "desc": "Lidded ceramic boxes for jewelry, keepsakes, and treasured mementos with soft closures.",
+        "img": "https://source.unsplash.com/1600x900/?growth%2Csuccess%2Cbusiness&sig=7"
+      }
     ],
     "roofing": [
-      { "title": "Polycarbonate Sheets", "desc": "Transparent & UV-resistant sheets for skylights & roofing.", "img": "/products/polycarbonate-sheets.jpeg" },
-      { "title": "GI Corrugated & Perforated Sheets", "desc": "Durable galvanized sheets for industrial roofing applications.", "img": "/products/gi-corrugated-perforated-sheets.jpeg" },
-      { "title": "Colour Coated Sheets", "desc": "Pre-painted sheets available in multiple colours and profiles.", "img": "/products/colour-coated-sheets.jpeg" },
-      { "title": "Deck Sheets", "desc": "Structural deck sheets for composite flooring systems.", "img": "/products/deck-sheets.jpeg" }
+      {
+        "title": "Textured Wall Tiles",
+        "desc": "Hand-pressed ceramic tiles for kitchen backsplashes, feature walls, and artistic installations.",
+        "img": "https://source.unsplash.com/1600x900/?business%2Coffice%2Cprofessional&sig=0"
+      },
+      {
+        "title": "Decorative Wall Planters",
+        "desc": "Wall-mounted ceramic vessels for succulents, air plants, and small garden arrangements.",
+        "img": "https://source.unsplash.com/1600x900/?team%2Cmeeting%2Ccorporate&sig=1"
+      },
+      {
+        "title": "Tile Art Series",
+        "desc": "Limited edition hand-glazed tiles that function as both functional and gallery-quality wall art.",
+        "img": "https://source.unsplash.com/1600x900/?city%2Cbuilding%2Cmodern&sig=2"
+      },
+      {
+        "title": "Architectural Ceramics",
+        "desc": "Custom-designed ceramic elements for interior walls, feature installations, and design accents.",
+        "img": "https://source.unsplash.com/1600x900/?workspace%2Cclean%2Cbright&sig=3"
+      }
     ],
     "accessories": [
-      { "title": "Weld Mesh & Chain Link", "desc": "For fencing, partitions and reinforcement mesh applications.", "img": "/products/weld-mesh-chain-link.jpeg" },
-      { "title": "Self Tapping Screws", "desc": "High-quality screws for sheet metal and roofing fastening.", "img": "/products/self-tapping-screws.jpeg" },
-      { "title": "Binding Wire", "desc": "Annealed wire for tying reinforcement bars in construction.", "img": "/products/binding-wire.jpeg" },
-      { "title": "Cement Sheet", "desc": "Fibre cement sheets for roofing & wall cladding applications.", "img": "/products/cement-sheet.jpeg" },
-      { "title": "Plate Cutting", "desc": "Custom plasma/gas cutting service to exact dimensions.", "img": "/products/plate-cutting.jpeg" },
-      { "title": "Foundation Bolts", "desc": "Anchor bolts for machinery and structural foundation use.", "img": "/products/foundation-bolts.jpeg" }
+      {
+        "title": "Ceramic Spoons & Utensils",
+        "desc": "Hand-formed serving spoons, spreaders, and small utensils with beautiful glaze finishes.",
+        "img": "https://source.unsplash.com/1600x900/?professional%2Csuit%2Cconfident&sig=4"
+      },
+      {
+        "title": "Incense & Ash Holders",
+        "desc": "Functional ceramic holders designed to safely burn incense while adding aesthetic appeal.",
+        "img": "https://source.unsplash.com/1600x900/?office%2Cinterior%2Cmodern&sig=5"
+      },
+      {
+        "title": "Plant Pots & Saucers",
+        "desc": "Ceramic planters in various sizes with drainage, combining function with artistic design.",
+        "img": "https://source.unsplash.com/1600x900/?brand%2Cidentity%2Cprofessional&sig=6"
+      },
+      {
+        "title": "Soap & Trinket Dishes",
+        "desc": "Small decorative dishes perfect for bathrooms, desks, and entryways to corral daily essentials.",
+        "img": "https://source.unsplash.com/1600x900/?growth%2Csuccess%2Cbusiness&sig=7"
+      },
+      {
+        "title": "Custom Glazing Service",
+        "desc": "Work with our artist to choose custom glazes and finishes for your commissioned pieces.",
+        "img": "https://source.unsplash.com/1600x900/?business%2Coffice%2Cprofessional&sig=0"
+      },
+      {
+        "title": "Gift Sets & Collections",
+        "desc": "Thoughtfully curated ceramic gift sets, perfect for weddings, housewarmings, and special occasions.",
+        "img": "https://source.unsplash.com/1600x900/?team%2Cmeeting%2Ccorporate&sig=1"
+      }
     ]
+  },
+  "cta": {
+    "label": "Get in Touch",
+    "buttonText": "Get in Touch"
   }
 }
